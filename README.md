@@ -1,3 +1,7 @@
+# 🎯 FocusFlow - Productivity App vercel
+
+https://focusflow-51cwdtlym-jatri19s-projects.vercel.app/
+
 # 🎯 FocusFlow - Productivity App
 
 **FocusFlow** adalah aplikasi produktivitas all-in-one yang membantu Anda mengelola tugas, membangun kebiasaan baik, fokus dengan teknik Pomodoro, dan melacak produktivitas Anda. Dibangun dengan Vue 3 + Vite untuk performa optimal.
